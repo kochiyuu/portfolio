@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>古地 優菜 | Wri＆Co代表・インタビューライター</title>
+<meta name="description" content="古地 優菜（こち・ゆうな）。Wri＆Co代表（対話と言葉の編集者・インタビューライター）。「まだ言葉になっていない価値を、あなたの資産に。」">
+<meta property="og:title" content="古地 優菜 | Wri＆Co代表・インタビューライター">
+<meta property="og:description" content="まだ言葉になっていない価値を、あなたの資産に。">
+<meta property="og:type" content="website">
+
+<style>
+  /* ===== 色の設定（ここを変えると全体の雰囲気が変わります） ===== */
+  :root {
+    --bg: #fbf7f2;        /* 背景：あたたかいクリーム色 */
+    --card: #ffffff;      /* カードの背景 */
+    --text: #3b2f2a;      /* 文字：深いブラウン */
+    --muted: #7a6a62;     /* 補助の文字 */
+    --accent: #c0603f;    /* アクセント：テラコッタ */
+    --accent-soft: #f6e4da;
+    --sage: #5f8467;      /* サブカラー：落ち着いた緑 */
+    --sage-soft: #e6efe7;
+    --line: #eadfd5;
+  }
+
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+    line-height: 1.9;
+    -webkit-text-size-adjust: 100%;
+  }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 0 20px; }
+  section { padding: 56px 0; }
+  h2 {
+    font-family: "Hiragino Mincho ProN", "Yu Mincho", "游明朝", serif;
+    font-size: 1.5rem;
+    margin: 0 0 24px;
+    letter-spacing: .06em;
+  }
+  h2::after {
+    content: "";
+    display: block;
+    width: 44px; height: 3px;
+    margin-top: 10px;
+    background: var(--accent);
+    border-radius: 2px;
+  }
+  p { margin: 0 0 1em; }
+
+  /* ===== 一番上 ===== */
+  .hero {
+    padding: 72px 0 56px;
+    background: linear-gradient(180deg, var(--accent-soft) 0%, var(--bg) 100%);
+    text-align: center;
+  }
+  .hero .role {
+    display: inline-block;
+    font-size: .9rem;
+    color: var(--accent);
+    background: #fff;
+    border: 1px solid var(--accent);
+    border-radius: 999px;
+    padding: 4px 16px;
+    margin-bottom: 18px;
+  }
+  .hero h1 {
+    font-family: "Hiragino Mincho ProN", "Yu Mincho", "游明朝", serif;
+    font-size: clamp(2rem, 6vw, 2.8rem);
+    margin: 0 0 6px;
+    letter-spacing: .1em;
+  }
+  .hero .yomi { color: var(--muted); font-size: .95rem; margin-bottom: 22px; }
+  .hero .tagline {
+    font-family: "Hiragino Mincho ProN", "Yu Mincho", "游明朝", serif;
+    font-size: clamp(1.1rem, 3.5vw, 1.4rem);
+    margin: 0 0 28px;
+  }
+  .btn {
+    display: inline-block;
+    background: var(--accent);
+    color: #fff;
+    text-decoration: none;
+    padding: 12px 28px;
+    border-radius: 999px;
+    font-weight: bold;
+  }
+  .btn:hover { opacity: .88; }
+
+  /* ===== 自己紹介 ===== */
+  .about p { max-width: 38em; }
+
+  /* ===== スキル ===== */
+  .tags { display: flex; flex-wrap: wrap; gap: 10px; padding: 0; margin: 0; list-style: none; }
+  .tags li {
+    background: var(--sage-soft);
+    color: #3f5f47;
+    border-radius: 999px;
+    padding: 6px 16px;
+    font-size: .95rem;
+  }
+
+  /* ===== 実績カード ===== */
+  .cards { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 22px;
+    box-shadow: 0 2px 8px rgba(80, 50, 30, .05);
+  }
+  .card .year {
+    display: inline-block;
+    font-size: .8rem;
+    color: var(--accent);
+    background: var(--accent-soft);
+    border-radius: 6px;
+    padding: 1px 10px;
+    margin-bottom: 8px;
+  }
+  .card h3 { font-size: 1.05rem; margin: 0 0 8px; line-height: 1.6; }
+  .card p { font-size: .93rem; color: var(--muted); margin: 0; line-height: 1.8; }
+  .todo { background: #fff3b8; color: #6a5300; padding: 0 4px; border-radius: 3px; } /* 書き足す場所の目印 */
+
+  /* ===== 所属 ===== */
+  .affil { padding: 0; margin: 0; list-style: none; }
+  .affil li { padding: 10px 0; border-bottom: 1px solid var(--line); }
+  .affil li:first-child { border-top: 1px solid var(--line); }
+
+  /* ===== 連絡先 ===== */
+  .contact { text-align: center; background: var(--sage-soft); }
+  .contact h2::after { margin-left: auto; margin-right: auto; }
+  .contact p { color: #3f5f47; }
+  .contact .btn { background: var(--sage); }
+
+  footer { text-align: center; color: var(--muted); font-size: .85rem; padding: 24px 0 40px; }
+</style>
+</head>
+<body>
+
+<!-- ===== 一番上 ===== -->
+<header class="hero">
+  <div class="wrap">
+    <span class="role">Wri＆Co代表（対話と言葉の編集者・インタビューライター）</span>
+    <h1>古地 優菜</h1>
+    <div class="yomi">こち・ゆうな</div>
+    <p class="tagline">「まだ言葉になっていない価値を、<br class="sp">あなたの資産に。」</p>
+    <a class="btn" href="#contact">お問い合わせ</a>
+  </div>
+</header>
+
+<main>
+  <!-- ===== 自己紹介 ===== -->
+  <section class="about" id="about">
+    <div class="wrap">
+      <h2>自己紹介</h2>
+      <p>奈良県出身、長崎県諫早市在住。転勤族の妻であり2児の母。転勤に左右されないキャリアを築くため、2013年にクラウドフリーライターとして独立。これまでの取材人数は300人以上。まちづくりから企業事例まで幅広いコンテンツを、ターゲットに刺さる言葉で社会に届けています。</p>
+    </div>
+  </section>
+
+  <!-- ===== スキル ===== -->
+  <section id="skills">
+    <div class="wrap">
+      <h2>スキル</h2>
+      <ul class="tags">
+        <li>インタビュー・取材</li>
+        <li>キャリアコンサルティング（再取得中）</li>
+        <li>ファシリテーション</li>
+        <li>コミュニティ運営</li>
+        <li>イベント企画・運営</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===== 実績・取り組み ===== -->
+  <section id="works">
+    <div class="wrap">
+      <h2>実績・取り組み</h2>
+      <div class="cards">
+
+        <article class="card">
+          <span class="year">2022年〜</span>
+          <h3>長崎友輪家（ながさきゆーりんちー）</h3>
+          <p>2022年〜2024年、「長崎県関係人口コミュニティ運営・強化業務」（地域づくり推進課）を受託し、長崎県発の公式オンラインコミュニティの設立・運営に携わる。2025年以降は協会に事業譲渡し、長崎県公認のオンラインコミュニティとして官民の垣根を超えた活動を実施。</p>
+        </article>
+
+        <article class="card">
+          <span class="year">2024年〜</span>
+          <h3>CLS（コミュニティリーダーズサミット）出島</h3>
+          <p>マーケティングの新たな手法である「コミュニティマーケティング」を地域活性化に落とし込む取り組み。長崎で開催し、これまで150名以上が参加。</p>
+        </article>
+
+        <article class="card">
+          <span class="year">2017年</span>
+          <h3>Hokkaido Design Code 共同創業</h3>
+          <p>北海道釧路市で、女性3人の会社を共同創業（現在は独立）。主な活動に、港まちベース 946BANYA がある。</p>
+        </article>
+
+        <article class="card">
+          <span class="year">2020年</span>
+          <h3>一般社団法人日本ワーケーション協会</h3>
+          <p>協会を共同設立し、理事を務める。ワーケーション、親子ワーケーション、デュアルスクール等が当たり前に選べる社会を目指して、各地で活動。</p>
+        </article>
+
+        <article class="card">
+          <span class="year"><span class="todo">【ここに年を入れる】</span></span>
+          <h3>一般社団法人探究共創基準協会</h3>
+          <p>理事を務める。<span class="todo">【ここに活動内容を入れる】</span></p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 所属団体 ===== -->
+  <section id="affiliations">
+    <div class="wrap">
+      <h2>所属団体・コミュニティ</h2>
+      <ul class="affil">
+        <li>一般社団法人日本ワーケーション協会　理事</li>
+        <li>インルート株式会社　役員</li>
+        <li>一般社団法人探究共創基準協会　理事</li>
+        <li>長崎・新たな暮らし方会議（NeLiCoN）　共同代表</li>
+        <li>長崎県公認オンラインコミュニティ「長崎友輪家」　運営代表</li>
+        <li>CLS（コミュニティリーダーズサミット）出島　運営代表</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===== 連絡先 ===== -->
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <h2>お問い合わせ</h2>
+      <p>取材・執筆、コミュニティ運営、イベントのご相談など、お気軽にご連絡ください。</p>
+      <!-- パート2でSupabaseのフォームに置き換えます -->
+      <a class="btn" href="mailto:kochi@wrico.work">kochi@wrico.work</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">© 古地 優菜 / Wri＆Co</div>
+</footer>
+
+</body>
+</html>
